@@ -1,11 +1,11 @@
-# Written by karkhana's tap workflow (scripts/stamp-tap.py) from versions.env at karkhana-v6.0.0.
+# Written by karkhana's tap workflow (scripts/stamp-tap.py) from versions.env at karkhana-v6.0.1.
 # Do not edit in the tap: the next GA overwrites it.
 class KhSetup < Formula
   desc "One command from a fresh machine to the karkhana setup stage"
   homepage "https://github.com/sastaticket/homebrew-karkhana"
-  url "https://raw.githubusercontent.com/sastaticket/homebrew-karkhana/main/dist/kh-setup-karkhana-v6.0.0.tar.gz"
-  version "6.0.0"
-  sha256 "f5111037736144118d986eaefdf165933c90ae7d1dffd34c8024ec9125d293e7"
+  url "https://raw.githubusercontent.com/sastaticket/homebrew-karkhana/main/dist/kh-setup-karkhana-v6.0.1.tar.gz"
+  version "6.0.1"
+  sha256 "5d1053c2bfe8ba7c4886fb89398c19fd4acd1f0c9716ae49ae7b66a05e3606ea"
 
   depends_on "sastaticket/karkhana/karkhana-bd"
   depends_on "sastaticket/karkhana/karkhana-dolt"
